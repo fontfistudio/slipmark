@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slipmark — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #FFFFFF;
+      --surface-subtle: #F6F7F6;
+      --text: #141614;
+      --text-secondary: #595D58;
+      --border: #E6E8E5;
+      --brand: #C7F36B;
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .shell {
+      width: min(100% - 40px, 820px);
+      margin: 0 auto;
+      padding: 36px 0 64px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 660;
+      letter-spacing: -0.04em;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .mark {
+      position: relative;
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .mark::before, .mark::after {
+      content: "";
+      position: absolute;
+      width: 17px;
+      height: 19px;
+      border: 1.8px solid var(--text);
+      border-radius: 5px;
+    }
+    .mark::before { left: 1px; top: 8px; background: #FFFFFF; }
+    .mark::after { left: 8px; top: 1px; background: var(--brand); }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--text);
+      box-shadow: 0 0 0 2.5px var(--brand);
+    }
+    .hero { margin: 36px 0 28px; }
+    .eyebrow {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      margin: 0 0 10px;
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.1;
+      letter-spacing: -0.04em;
+      font-weight: 650;
+      margin: 0 0 12px;
+    }
+    .lead {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin: 0;
+      max-width: 640px;
+    }
+    section.card {
+      margin: 0 0 16px;
+      padding: 22px 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: 0 1px 2px rgba(20,22,20,0.04), 0 4px 12px -4px rgba(20,22,20,0.05);
+    }
+    h2 {
+      font-size: 16px;
+      font-weight: 630;
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+    }
+    p { margin: 0 0 10px; color: var(--text-secondary); }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 8px 0 0; padding-left: 20px; color: var(--text-secondary); }
+    li { margin-bottom: 6px; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 13px;
+      padding: 1px 5px;
+      border-radius: 5px;
+      background: var(--surface-subtle);
+      color: var(--text);
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <span class="brand"><span class="mark" aria-hidden="true"></span>Slipmark</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>100% On This Device</span>
+    </header>
+
+    <div class="hero">
+      <p class="eyebrow">Privacy Policy · Version 0.13.1</p>
+      <h1>Your workspace stays on this device.</h1>
+      <p class="lead">Slipmark is a local-first Chrome extension. There is no account, no cloud AI, no analytics, no advertising, and no data transmission to external servers.</p>
+    </div>
+
+    <section class="card">
+      <h2>1. Data stored locally on your device</h2>
+      <p>To remember and restore your browser work, Slipmark stores the following metadata exclusively in Chrome's local extension storage (<code>chrome.storage.local</code>) and temporary session storage (<code>chrome.storage.session</code>):</p>
+      <ul>
+        <li>HTTP and HTTPS page addresses (URLs), page titles, tab order, pinned state, and tab group names/colors.</li>
+        <li>Limited interaction timestamps and visit counters for open work pages.</li>
+        <li>Named saved workspace copies, your optional next-step notes, and closed-tab recovery archives.</li>
+        <li>Locally derived workspace/activity associations, your explicit project assignments/corrections, exact-URL grouping preferences, and dismissed suggestions.</li>
+      </ul>
+      <p><strong>What Slipmark never accesses:</strong> Slipmark requests no host permissions and injects no content scripts. It cannot read page bodies, form inputs, passwords, cookies, or document contents. Incognito windows, protected browser URLs (such as <code>chrome://</code>), and URLs containing embedded usernames or passwords are excluded.</p>
+    </section>
+
+    <section class="card">
+      <h2>2. Zero network transmission and strict CSP</h2>
+      <p>Slipmark does not send your browsing metadata to any developer server or third party. Its extension pages enforce a strict Content Security Policy (<code>connect-src 'none'</code>) that blocks extension network requests, and all scripts, styles, and fonts are packaged locally.</p>
+      <p>When you click a saved page to reopen it, Chrome performs the normal web request to that website directly.</p>
+    </section>
+
+    <section class="card">
+      <h2>3. Permissions explained</h2>
+      <ul>
+        <li><code>tabs</code> — find open tabs, capture workspace checkpoints, focus existing tabs without duplication, and restore saved copies.</li>
+        <li><code>tabGroups</code> — read existing Chrome group labels and optionally organize related tabs into reversible native Chrome tab groups.</li>
+        <li><code>storage</code> — persist your workspaces, notes, settings, and recovery archives locally on your device.</li>
+        <li><code>alarms</code> — schedule periodic local checkpoints, debounced grouping, and your optional Catch-up schedule.</li>
+        <li><code>idle</code> — detect inactivity and return after a break so Slipmark can surface your pre-break return point.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Retention, exclusions, and your controls</h2>
+      <p>Inside Slipmark Settings, you can pause recording at any time, exclude specific domains (and their subdomains) from new recordings, export a portable JSON backup, delete individual saved copies or archives, or delete all saved data in one click.</p>
+      <p>Raw activity and unconfirmed project-resource rows age out after 7 days when next processed. Named saved copies and recovery archives are protected from routine pruning within the 6 MiB local budget. Removing the extension permanently removes its local extension storage.</p>
+      <p>Note: Full URLs and exported JSON backups can contain sensitive parameters. Exclude sensitive sites in Settings and protect exported backup files as you would work documents.</p>
+    </section>
+
+    <section class="card">
+      <h2>5. Compliance with Chrome Web Store User Data Policy</h2>
+      <p>Slipmark does not collect, transfer, sell, or share user data with third parties. All processing of browser metadata occurs deterministically on the user's device solely to provide workspace memory, search, tab organization, and work resumption.</p>
+    </section>
+
+    <section class="card">
+      <h2>6. Contact</h2>
+      <p>If you have questions about this privacy policy or Slipmark's local data handling, contact the publisher via the support link listed on the Chrome Web Store page.</p>
+    </section>
+
+    <footer>
+      Effective for Slipmark 0.13.1 (local build). Any future release introducing optional cloud services or sync will update this policy before activation.
+    </footer>
+  </main>
+</body>
+</html>
